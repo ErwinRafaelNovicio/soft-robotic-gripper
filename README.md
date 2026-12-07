@@ -28,7 +28,7 @@ Department of Mechanical Engineering
 
 ---
 
-## TL;DR
+## Overview
 
 A three-finger **tendon-driven soft gripper** designed for the food industry, where products such as apples or mozzarella are often transported **floating in water channels**. The design combines:
 
